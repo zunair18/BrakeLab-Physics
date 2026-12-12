@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>BrakeLab</h1>
+    <p>Learn how cars stop.</p>
+    <input id="speed" type="range" min="0" max="100" value="50">
+    <h2 id="speedValue">50 km/h</h2>
+    <h3>Braking Distance</h3>
+    <p id="distance">14.0 meters</p>
+    <progress id="brakeBar" max="270" value="14"></progress>
+    <label for="road">Road Condition:</label>
+    <select id="road">
+        <option value="0.7">Dry Road</option>
+        <option value="0.4">Wet Road</option>
+        <option value="0.15">Icy Road</option>
+    <option value="0.5">Gravel Road</option>
+    </select>
+    <h2>How Brakes Work</h2>
+    <p>Brakes work by converting the kinetic energy of a moving vehicle into heat energy through friction. When you press the brake pedal, brake pads clamp down on the brake rotors, creating friction that slows down the wheels and eventually brings the vehicle to a stop. The effectiveness of braking can be influenced by factors such as speed, road conditions, and the condition of the braking system.</p>
+    <h2>Test Your Knowledge</h2>
+    <p>Which road has the longest braking distance?</p>
+    <button id="dryAnswer">Dry Road</button>
+    <button id="wetAnswer">Wet Road</button>
+    <button id="icyAnswer">Icy Road</button>
+    <p id="result"></p>
+    <h2>Try an Experiment</h2>
+    <p>Set the speed to 50 km/h on a dry road. then increase it to 100 km/h. Doubling the speed make the braking distance four times longer.
+    <p>Now compare dry wet and icy roads at the same speed lower friction increases braking distance.</p>
+    <p>This simulator uses a simplified physics model and does not inclued driver reaction time.</p>   
+    </p>  
+    <script src="script.js"></script>
+</body>
+</html>
